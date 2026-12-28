@@ -2,11 +2,25 @@
  "wishes": [
   {
    "kind": "happy",
-   "date": "2026-12-26",
+   "date": "2026-12-28",
    "title": {
     "en": "TEST: Good day",
     "te": "టెస్ట్: మంచి రోజు",
     "ar": "اختبار: يوم سعيد"
+   },
+   "message": {
+    "en": "This is only a test.",
+    "te": "ఇది పరీక్ష మాత్రమే.",
+    "ar": "هذا اختبار فقط."
+   }
+  },
+  {
+   "kind": "sad",
+   "date": "2026-12-29",
+   "title": {
+    "en": "TEST: Sad news",
+    "te": "టెస్ట్: విచారకరమైన వార్త",
+    "ar": "اختبار: خبر حزين"
    },
    "message": {
     "en": "This is only a test.",
